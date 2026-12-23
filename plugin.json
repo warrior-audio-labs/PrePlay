@@ -1,0 +1,29 @@
+{
+  "slug": "PrePlay",
+  "name": "PrePlay",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "",
+  "pluginUrl": "",
+  "manualUrl": "",
+  "sourceUrl": "",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "PrePlay",
+      "name": "PrePlay",
+      "description": "Accessible synchronized 16-stem loop player with 16 scenes, smooth crossfades, per-stem play/mute/solo/level/pan/reverse, and a stereo expander for direct outs.",
+      "tags": ["Sampler", "Utility"]
+    },
+    {
+      "slug": "PrePlayExpander",
+      "name": "PrePlay Expander",
+      "description": "Direct-output expander for PrePlay: 16 stereo stem outputs.",
+      "tags": ["Expander", "Utility"]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81.28mm" height="128.5mm" viewBox="0 0 81.28 128.5">
+  <rect width="81.28" height="128.5" fill="#1e1e22"/>
+  <rect x="1.5" y="1.5" width="78.28" height="125.5" rx="1.5" fill="#26262c" stroke="#5a5a66" stroke-width="0.5"/>
+  <text x="40.64" y="8" fill="#f2f2f2" font-family="Arial, sans-serif" font-size="4.6" font-weight="bold" text-anchor="middle">PrePlay</text>
+  <text x="40.64" y="12" fill="#b8b8c0" font-family="Arial, sans-serif" font-size="2.1" text-anchor="middle">Warrior Audio Labs</text>
+
+  <text x="12" y="15" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Run</text>
+  <text x="26" y="15" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Reset</text>
+  <text x="45" y="15" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Scene</text>
+  <text x="58" y="15" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Scene CV</text>
+  <text x="72" y="15" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Fade</text>
+
+  <text x="10" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Stem</text>
+  <text x="22" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Play</text>
+  <text x="34" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Level</text>
+  <text x="46" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Mute</text>
+  <text x="58" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Solo</text>
+  <text x="70" y="46" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Pan</text>
+
+  <text x="10" y="64" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Reverse</text>
+  <text x="28" y="64" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Master</text>
+  <text x="50" y="64" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Out L</text>
+  <text x="64" y="64" fill="#d7d7df" font-family="Arial, sans-serif" font-size="2" text-anchor="middle">Out R</text>
+</svg>
